@@ -1,0 +1,12 @@
+2025-09-17 22:29:52,269 | INFO     | SessionManager       | Session: session_20250917_222952 | ================================================================================
+2025-09-17 22:29:52,269 | INFO     | SessionManager       | Session: session_20250917_222952 | LangGraph AI装机助手 - 新会话开始
+2025-09-17 22:29:52,270 | INFO     | SessionManager       | Session: session_20250917_222952 | ================================================================================
+2025-09-17 22:29:52,270 | INFO     | SessionManager       | Session: session_20250917_222952 | 会话ID: session_20250917_222952
+2025-09-17 22:29:52,270 | INFO     | SessionManager       | Session: session_20250917_222952 | 开始时间: 2025-09-17 22:29:52
+2025-09-17 22:29:52,270 | INFO     | SessionManager       | Session: session_20250917_222952 | 用户需求: stderr test
+2025-09-17 22:29:52,270 | INFO     | SessionManager       | Session: session_20250917_222952 | 日志文件: D:\kaifa\computer list\langgraph-computer-builder\logs\session_20250917_222952_20250917.log
+2025-09-17 22:29:52,270 | INFO     | SessionManager       | Session: session_20250917_222952 | --------------------------------------------------------------------------------
+2025-09-17 22:29:52,270 | INFO     | StdOutCapture        | Session: session_20250917_222952 | STDOUT message
+2025-09-17 22:29:52,270 | ERROR    | StdErrCapture        | Session: session_20250917_222952 | STDERR message
+2025-09-17 22:29:52,270 | INFO     | StdOutCapture        | Session: session_20250917_222952 | [LOG] 当前会话日志已保存: D:\kaifa\computer list\langgraph-computer-builder\logs\session_20250917_222952_20250917.log
+2025-09-17 22:29:52,270 | INFO     | StdOutCapture        | Session: session_20250917_222952 | [RESET] 日志系统已重置，下次流程将创建新的日志文件

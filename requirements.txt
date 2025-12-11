@@ -1,0 +1,27 @@
+# =================================
+# AI装机系统 - 依赖项列表
+# =================================
+
+# 核心依赖项（必须安装）
+# -------------------------
+langchain
+langgraph
+langchain-openai
+neo4j
+python-dotenv
+redis
+aioredis  # 异步Redis支持
+setuptools  # 替代distutils（Python 3.12+需要）
+fastapi==0.104.1
+uvicorn[standard]==0.35.0
+pydantic>=1.10.0,<2.0.0
+
+# 可选依赖项（增强功能）
+# -------------------------
+# psutil>=5.8.0  # 系统监控和性能统计（可选）
+
+# 开发和调试依赖项（开发环境）
+# -------------------------
+# pytest  # 单元测试
+# black   # 代码格式化
+# flake8  # 代码检查

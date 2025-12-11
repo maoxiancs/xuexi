@@ -1,0 +1,10 @@
+2025-09-17 22:27:47,462 | INFO     | SessionManager       | Session: session_20250917_222747 | ================================================================================
+2025-09-17 22:27:47,462 | INFO     | SessionManager       | Session: session_20250917_222747 | LangGraph AI装机助手 - 新会话开始
+2025-09-17 22:27:47,462 | INFO     | SessionManager       | Session: session_20250917_222747 | ================================================================================
+2025-09-17 22:27:47,462 | INFO     | SessionManager       | Session: session_20250917_222747 | 会话ID: session_20250917_222747
+2025-09-17 22:27:47,462 | INFO     | SessionManager       | Session: session_20250917_222747 | 开始时间: 2025-09-17 22:27:47
+2025-09-17 22:27:47,462 | INFO     | SessionManager       | Session: session_20250917_222747 | 用户需求: ????
+2025-09-17 22:27:47,462 | INFO     | SessionManager       | Session: session_20250917_222747 | 日志文件: D:\kaifa\computer list\langgraph-computer-builder\logs\session_20250917_222747_20250917.log
+2025-09-17 22:27:47,462 | INFO     | SessionManager       | Session: session_20250917_222747 | --------------------------------------------------------------------------------
+2025-09-17 22:27:47,462 | INFO     | StdOutCapture        | Session: session_20250917_222747 | PRINT: hello world
+2025-09-17 22:27:47,463 | INFO     | Demo                 | Session: session_20250917_222747 | LOGGER: info message
